@@ -1,16 +1,17 @@
-## Hi there 👋
+##  Hello, I'm Zakaria
 
-<!--
-**lazrak-zakaria/lazrak-zakaria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Software Developer.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Java, Javascript, Typescript, SQL
+- **Backend:** Spring (Spring ecosystem), Express 
+- **Frontend:** React, Nextjs
+- **Tools & Concepts:** Linux, Git, Docker, Vagrant, Ansible, K3S, ArgoCD, Keycloak
+
+---
+
+## Current Focus
+
+- Deepening understanding of distributed systems
+- 42 Network curriculum
